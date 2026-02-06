@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "packages": {
+    "@explorins/pers-sdk": {
+      "signature": "50364eb0ec084a6a892323cdffaab1ca",
+      "file": true,
+      "replaced": "^2.0.10"
+    }
+  }
+}
